@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+line-bot-sdk
+ultralytics
+onnxruntime
+pillow
+requests
+opencv-python-headless
